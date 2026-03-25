@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frasson Advogados | Advocacia de Elite</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'frasson-dark': '#0F172A',
+                        'frasson-gold': '#BDA06D',
+                        'frasson-soft': '#F8FAFC',
+                    },
+                    fontFamily: {
+                        'serif': ['"Playfair Display"', 'serif'],
+                        'sans': ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { background-color: #FFFFFF; color: #0F172A; }
+        .glass-nav { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); border-bottom: 1px solid #F1F5F9; }
+        
+        /* Garantindo visibilidade das seções */
+        section { opacity: 1 !important; transform: none !important; }
+        
+        .area-card {
+            background: #FFFFFF;
+            border: 1px solid #F1F5F9;
+            transition: all 0.4s ease;
+            opacity: 1 !important;
+        }
+        .area-card:hover {
+            border-color: #BDA06D;
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+        }
+
+        .news-item {
+            border-bottom: 1px solid #F1F5F9;
+            transition: all 0.3s ease;
+            opacity: 1 !important;
+        }
+        .news-item:hover { background: #F8FAFC; padding-left: 1rem; }
+    </style>
+</head>
+<body class="font-sans">
+
+    <nav class="fixed top-0 w-full z-50 glass-nav">
+        <div class="container mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="text-xl font-serif font-bold tracking-tighter">
+                FRASSON<span class="text-frasson-gold italic">.</span>ADV
+            </div>
+            <div class="hidden md:flex space-x-8 text-[10px] uppercase tracking-widest font-bold text-slate-500">
+                <a href="#home" class="hover:text-frasson-gold transition">Início</a>
+                <a href="#escritorio" class="hover:text-frasson-gold transition">Escritório</a>
+                <a href="#atuacao" class="hover:text-frasson-gold transition">Áreas</a>
+                <a href="#noticias" class="hover:text-frasson-gold transition">Insights</a>
+                <a href="#contato" class="hover:text-frasson-gold transition">Contato</a>
+            </div>
+            <a href="https://wa.me/5511985761561" class="bg-frasson-dark text-white px-5 py-2 text-[10px] uppercase font-bold tracking-tighter hover:bg-frasson-gold transition">Falar Agora</a>
+        </div>
+    </nav>
+
+    <section id="home" class="h-screen flex items-center justify-center text-center px-6 bg-frasson-soft relative overflow-hidden">
+        <div class="absolute inset-0 opacity-40 bg-[url('https://www.transparenttextures.com/patterns/white-diamond.png')]"></div>
+        <div class="relative z-10 max-w-4xl">
+            <span class="block text-frasson-gold font-bold text-xs uppercase tracking-[0.4em] mb-6">Excelência Jurídica em São Paulo</span>
+            <h1 class="font-serif text-5xl md:text-8xl leading-tight text-frasson-dark mb-8">
+                Soluções Criativas para <br><span class="italic font-light">Questões Complexas.</span>
+            </h1>
+            <p class="text-slate-500 max-w-2xl mx-auto text-lg mb-10 font-light leading-relaxed">
+                Frasson Advogados: Expertise em Direito Digital, LGPD e Imobiliário com foco absoluto em sigilo e resultados.
+            </p>
+            <div class="flex justify-center gap-4">
+                <a href="#atuacao" class="bg-frasson-dark text-white px-8 py-4 text-xs uppercase font-bold tracking-widest hover:bg-frasson-gold transition">Nossas Áreas</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="escritorio" class="py-24 bg-white">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="font-serif text-4xl mb-6 italic">O Escritório</h2>
+                <p class="text-slate-600 leading-relaxed mb-6 font-light">
+                    O Frasson Advogados presta serviços jurídicos de excelência, fornecendo soluções eficazes para as mais diversas questões jurídicas. Nossos valores são ética, transparência e comprometimento absoluto.
+                </p>
+                <div class="border-l-4 border-frasson-gold pl-6 py-2 italic text-slate-500 font-light">
+                    "Garantimos a confidencialidade e o sigilo total das informações de nossos clientes."
+                </div>
+            </div>
+            <div class="h-80 bg-slate-100 overflow-hidden rounded-lg">
+                <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&q=80&w=1000" class="w-full h-full object-cover grayscale" alt="Office">
+            </div>
+        </div>
+    </section>
+
+    <section id="atuacao" class="py-24 bg-frasson-soft">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl mb-2 text-frasson-dark">Expertise Técnica</h2>
+                <p class="text-[10px] uppercase tracking-[0.3em] text-frasson-gold font-bold">Segmentos de Atuação Especializada</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="area-card p-10 rounded-sm">
+                    <i class="fas fa-shield-halved text-frasson-gold text-2xl mb-6 block"></i>
+                    <h3 class="font-serif text-xl mb-4">Direito Digital & LGPD</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed font-light">Adequação integral à LGPD, mapeamento de dados e resposta a incidentes.</p>
+                </div>
+                <div class="area-card p-10 rounded-sm">
+                    <i class="fas fa-city text-frasson-gold text-2xl mb-6 block"></i>
+                    <h3 class="font-serif text-xl mb-4">Imobiliário</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed font-light">Regularização de imóveis e assessoria em âmbitos judiciais e extrajudiciais.</p>
+                </div>
+                <div class="area-card p-10 rounded-sm">
+                    <i class="fas fa-file-signature text-frasson-gold text-2xl mb-6 block"></i>
+                    <h3 class="font-serif text-xl mb-4">Contratos</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed font-light">Análise e revisão de instrumentos para tecnologia e prestação de serviços.</p>
+                </div>
+                <div class="area-card p-10 rounded-sm">
+                    <i class="fas fa-user-secret text-frasson-gold text-2xl mb-6 block"></i>
+                    <h3 class="font-serif text-xl mb-4">Criminal</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed font-light">Atuação em crimes digitais, fraudes e ocorrências não digitais.</p>
+                </div>
+                <div class="area-card p-10 rounded-sm">
+                    <i class="fas fa-gavel text-frasson-gold text-2xl mb-6 block"></i>
+                    <h3 class="font-serif text-xl mb-4">Cível</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed font-light">Consultivo e contencioso em relações de consumo e desacordos comerciais.</p>
+                </div>
+                <div class="area-card p-10 rounded-sm">
+                    <i class="fas fa-wallet text-frasson-gold text-2xl mb-6 block"></i>
+                    <h3 class="font-serif text-xl mb-4">Superendividamento</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed font-light">Assessoria estratégica para utilização da Lei 14.181/2021.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="noticias" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-end mb-12 border-b border-slate-100 pb-6">
+                <h2 class="font-serif text-4xl italic">Insights Jurídicos</h2>
+                <p class="text-[10px] uppercase font-bold text-slate-400">Notícias e Atualizações</p>
+            </div>
+            <div class="space-y-2">
+                <div class="news-item p-6 flex flex-col md:flex-row justify-between items-center group">
+                    <div class="text-left w-full">
+                        <span class="text-frasson-gold text-[9px] font-bold uppercase tracking-widest mb-1 block">Direito Digital</span>
+                        <h4 class="text-xl font-serif text-frasson-dark font-bold">O impacto da LGPD no mercado imobiliário em 2026</h4>
+                    </div>
+                    <span class="text-slate-400 text-[10px] font-bold mt-2 md:mt-0 uppercase">Março 2026</span>
+                </div>
+                <div class="news-item p-6 flex flex-col md:flex-row justify-between items-center group">
+                    <div class="text-left w-full">
+                        <span class="text-frasson-gold text-[9px] font-bold uppercase tracking-widest mb-1 block">Cibercrimes</span>
+                        <h4 class="text-xl font-serif text-frasson-dark font-bold">Fraudes no PIX: Como reaver valores judicialmente</h4>
+                    </div>
+                    <span class="text-slate-400 text-[10px] font-bold mt-2 md:mt-0 uppercase">Fevereiro 2026</span>
+                </div>
+                <div class="news-item p-6 flex flex-col md:flex-row justify-between items-center group">
+                    <div class="text-left w-full">
+                        <span class="text-frasson-gold text-[9px] font-bold uppercase tracking-widest mb-1 block">Sucessões</span>
+                        <h4 class="text-xl font-serif text-frasson-dark font-bold">Inventário Extrajudicial: Desburocratizando a herança</h4>
+                    </div>
+                    <span class="text-slate-400 text-[10px] font-bold mt-2 md:mt-0 uppercase">Janeiro 2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato" class="py-24 bg-frasson-dark text-white">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-16">
+            <div>
+                <h2 class="font-serif text-5xl mb-10 italic text-frasson-gold">Fale Conosco</h2>
+                <div class="space-y-6 text-slate-400 font-light">
+                    <p><i class="fab fa-whatsapp text-frasson-gold mr-3"></i> (11) 9 8576-1561</p>
+                    <p><i class="far fa-envelope text-frasson-gold mr-3"></i> tfrasson@frassonadvogados.com.br</p>
+                    <p><i class="fas fa-location-dot text-frasson-gold mr-3"></i> Av. Paulista 1471, sala 110 - São Paulo/SP</p>
+                </div>
+            </div>
+            <form class="space-y-4">
+                <input type="text" placeholder="Seu Nome" class="w-full bg-slate-800 border-none p-4 text-white focus:ring-1 focus:ring-frasson-gold outline-none">
+                <textarea placeholder="Como podemos ajudar?" class="w-full bg-slate-800 border-none p-4 text-white h-32 focus:ring-1 focus:ring-frasson-gold outline-none"></textarea>
+                <button class="bg-frasson-gold text-frasson-dark w-full py-4 font-bold text-xs uppercase tracking-widest hover:bg-white transition">Enviar Mensagem</button>
+            </form>
+        </div>
+        <div class="text-center mt-20 text-[10px] text-slate-600 tracking-widest uppercase border-t border-slate-800 pt-10">
+            Frasson Advogados &copy; 2026 | Web Vortex Elite
+        </div>
+    </footer>
+
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Animação de entrada suave apenas
+        gsap.from("#home h1, #home p, #home div", {
+            y: 30,
+            opacity: 0,
+            duration: 1,
+            stagger: 0.2,
+            ease: "power2.out"
+        });
+    </script>
+</body>
+</html>
